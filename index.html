@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>catch</title>
+  </head>
+  <body class="bg-[#516dff] h-screen">
+    <main class="h-full ">
+      <section class="screen h-[100vh] flex flex-col justify-center items-center">
+        <h1 class="text-[32px] text-white">Catch The Insect</h1>
+        <button id="start" class="bg-white text-[#516dff] w-[160px] h-[60px] cursor-pointer hover:bg-gray-200 ">Play Game</button>
+      </section>
+      <section class="*:text-white h-[100vh] flex flex-col justify-center items-center screen">
+        <p class="text-[32px] ">What is your "favorite" insect?</p>
+        <div class="flex flex-row gap-5 ">
+        <div class="choose w-[150px] h-[150px] border-2 flex flex-col justify-center items-center  cursor-pointer hover:bg-white hover:text-[#516dff]">
+          <span>fly</span>
+          <img class=" w-[100px] h-[100pxpx]" src="./img/fly_PNG3946.png" alt="">
+        </div>
+        <div class="choose w-[150px] h-[150px] border-2 flex flex-col justify-center items-center  cursor-pointer hover:bg-white hover:text-[#516dff]">
+          <span>musquito</span>
+          <img class="w-[100px] h-[100pxpx]" src="./img/mosquito_PNG18175.png" alt="">
+        </div>
+        <div class="choose w-[150px] h-[150px] border-2 flex flex-col justify-center items-center  cursor-pointer hover:bg-white hover:text-[#516dff]">
+          <span>spider</span>
+          <img class="w-[100px] h-[100pxpx]" src="./img/spider_PNG12.png" alt="">
+        </div>
+        <div class="choose w-[150px] h-[150px] border-2 flex flex-col justify-center items-center  cursor-pointer hover:bg-white hover:text-[#516dff]">
+          <span>roach</span>
+          <img class="w-[100px] h-[100pxpx]" src="./img/roach_PNG12163.png" alt="">
+        </div>
+        </div>
+      </section>
+      <section id="container" class="screen h-[100vh] text-white text-[20px] flex justify-between p-5">
+        <span id="time">time</span>
+        <span id="score">score</span>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
